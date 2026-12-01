@@ -1,0 +1,10 @@
+# Mac clutter
+.DS_Store
+
+# Only MP3s belong here. Lossless files and sessions stay on the studio drive,
+# so they never end up public by accident.
+*.wav
+*.aif
+*.aiff
+*.flac
+*.logicx/
