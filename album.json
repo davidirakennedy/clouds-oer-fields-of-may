@@ -1,5 +1,13 @@
 {
   "title": "Clouds O’er Fields of May",
   "artist": "David Ira Kennedy",
-  "tracks": []
+  "tracks": [
+    { "id": "alcohol", "title": "Alcohol" },
+    { "id": "time", "title": "Time" },
+    { "id": "one-more-show", "title": "One More Show" },
+    { "id": "forever", "title": "Forever" },
+    { "id": "now-we-know", "title": "Now We Know" },
+    { "id": "just-like-a-memory", "title": "Just Like a Memory" },
+    { "id": "paradise", "title": "Paradise" }
+  ]
 }
